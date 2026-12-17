@@ -1,1 +1,1 @@
-{"schema_version":1,"timezone":"America/New_York","updated_at":"2026-12-17T02:37:13.469Z","commitments":[{"id":"501cf6cd-844d-4ad2-8124-c04fbe7ee5b6","label":"Website verification test","start_date":"2026-12-16","schedule":{"type":"weekly_target","target":3},"description":"3 days per week"}],"records":[]}
+{"schema_version":1,"timezone":"America/New_York","updated_at":null,"commitments":[],"records":[]}
