@@ -1,1 +1,1 @@
-{"schema_version":1,"timezone":"America/New_York","updated_at":null,"commitments":[],"records":[]}
+{"schema_version":1,"timezone":"America/New_York","updated_at":"2026-12-17T02:44:15.693Z","commitments":[{"id":"660b4085-b2a2-4cd6-b28c-08741bb7baf0","label":"Exercise","start_date":"2026-12-16","schedule":{"type":"weekdays","weekdays":[1,2,3,4,5,6,0]},"description":"Every day"}],"records":[]}
